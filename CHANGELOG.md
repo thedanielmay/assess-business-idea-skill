@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.5 - 2026-12-07
+
+- The version and tag gate now travels with the repo. `scripts/hooks/pre-commit` runs the agent-tools skills checker, and `scripts/install-hooks.sh` links it into `.git/hooks`, which a clone does not carry. `SKILLS_CHECK` points the hook at a copy of the checker kept elsewhere.
+
 ## 1.5.4 - 2026-11-26
 
 - The ScrapingBee request goes to curl on standard input, so the key does not show in the process list.
